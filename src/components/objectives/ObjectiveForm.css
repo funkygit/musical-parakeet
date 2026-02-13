@@ -1,0 +1,36 @@
+.objective-form-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.project-summary-panel {
+    display: flex;
+    gap: 2rem;
+    padding: 1rem;
+    background-color: var(--accent);
+    border-radius: var(--radius);
+    margin-bottom: 1rem;
+}
+
+.summary-item {
+    display: flex;
+    flex-direction: column;
+}
+
+.summary-label {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    color: var(--muted-foreground);
+    font-weight: 600;
+}
+
+.summary-value {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--primary);
+}
+
+.summary-value.error {
+    color: var(--destructive);
+}

@@ -1,0 +1,19 @@
+.progress-root {
+    position: relative;
+    height: 0.5rem;
+    /* h-2 */
+    width: 100%;
+    overflow: hidden;
+    border-radius: 9999px;
+    /* rounded-full */
+    background-color: var(--secondary);
+}
+
+.progress-indicator {
+    height: 100%;
+    width: 100%;
+    flex: 1;
+    background-color: var(--primary);
+    transition: transform 0.3s ease-in-out;
+    /* transition-all */
+}

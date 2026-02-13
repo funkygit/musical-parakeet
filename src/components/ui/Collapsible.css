@@ -1,0 +1,37 @@
+.collapsible-trigger {
+    display: flex;
+    width: 100%;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    font-weight: 500;
+    border-radius: var(--radius);
+    background-color: var(--background);
+    transition: background-color 0.2s;
+    border: 1px solid var(--border);
+    cursor: pointer;
+}
+
+.collapsible-trigger:hover {
+    background-color: var(--secondary);
+}
+
+.collapsible-trigger[data-state="open"] {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+    border-bottom: none;
+}
+
+.collapsible-content {
+    overflow: hidden;
+    border: 1px solid var(--border);
+    border-top: none;
+    border-bottom-left-radius: var(--radius);
+    border-bottom-right-radius: var(--radius);
+    background-color: var(--background);
+    animation: slideDown 0.2s ease-out;
+}
+
+.collapsible-content[data-state="closed"] {
+    display: none;
+}

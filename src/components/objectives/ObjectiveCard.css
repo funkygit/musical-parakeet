@@ -1,0 +1,78 @@
+.objective-card {
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    background-color: var(--background);
+    overflow: hidden;
+    box-shadow: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+}
+
+.objective-card-header {
+    padding: 1rem;
+    background-color: var(--secondary);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.objective-title {
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.objective-project {
+    font-size: 0.75rem;
+    color: var(--muted-foreground);
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+}
+
+.objective-body {
+    display: flex;
+    flex-direction: column;
+}
+
+.half-section {
+    padding: 1rem;
+    flex: 1;
+}
+
+.half-header {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 0.5rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: var(--muted-foreground);
+}
+
+.half-content {
+    font-size: 0.875rem;
+}
+
+/* Whole Year Split */
+.whole-year-split {
+    display: flex;
+    flex-direction: row;
+}
+
+.whole-year-split .half-section:first-child {
+    border-right: 1px solid var(--border);
+}
+
+.na-text {
+    color: var(--muted-foreground);
+    font-style: italic;
+    font-size: 0.875rem;
+    text-align: center;
+    padding: 2rem 0;
+}
+
+/* Metrics */
+.metric-row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 0.5rem;
+    padding-top: 0.5rem;
+    border-top: 1px dashed var(--border);
+}
